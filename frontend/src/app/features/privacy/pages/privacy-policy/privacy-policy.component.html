@@ -1,0 +1,103 @@
+<div class="privacy-page">
+  <header class="privacy-topbar">
+    <button type="button" class="btn-back" (click)="goBack()">
+      <i class="bi bi-arrow-left"></i>
+      <span>{{ 'privacy.back' | t }}</span>
+    </button>
+    <app-brand-logo class="topbar-brand" size="sm" />
+    <app-language-switch align="end" />
+  </header>
+
+  <main class="privacy-content">
+    <h1>{{ 'privacy.title' | t }}</h1>
+    <p class="updated">{{ 'privacy.updated' | t }}</p>
+    <p>{{ 'privacy.intro' | t }}</p>
+
+    <section>
+      <h2>{{ 'privacy.controller.title' | t }}</h2>
+      <p>{{ 'privacy.controller.body' | t }}</p>
+      <a class="email-link" [href]="emailHref">
+        <i class="bi bi-envelope"></i>
+        <span>{{ email }}</span>
+      </a>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.data.title' | t }}</h2>
+      <ul>
+        <li><strong>{{ 'privacy.data.accountLabel' | t }}</strong> {{ 'privacy.data.account' | t }}</li>
+        <li><strong>{{ 'privacy.data.profileLabel' | t }}</strong> {{ 'privacy.data.profile' | t }}</li>
+        <li><strong>{{ 'privacy.data.contentLabel' | t }}</strong> {{ 'privacy.data.content' | t }}</li>
+        <li><strong>{{ 'privacy.data.gameLabel' | t }}</strong> {{ 'privacy.data.game' | t }}</li>
+        <li><strong>{{ 'privacy.data.technicalLabel' | t }}</strong> {{ 'privacy.data.technical' | t }}</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.purposes.title' | t }}</h2>
+      <ul>
+        <li><strong>{{ 'privacy.purposes.serviceLabel' | t }}</strong> {{ 'privacy.purposes.service' | t }}</li>
+        <li><strong>{{ 'privacy.purposes.securityLabel' | t }}</strong> {{ 'privacy.purposes.security' | t }}</li>
+      </ul>
+      <p>{{ 'privacy.purposes.noMarketing' | t }}</p>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.visibility.title' | t }}</h2>
+      <p>{{ 'privacy.visibility.intro' | t }}</p>
+      <ul>
+        <li>{{ 'privacy.visibility.profile' | t }}</li>
+        <li>{{ 'privacy.visibility.reviews' | t }}</li>
+        <li>{{ 'privacy.visibility.leaderboard' | t }}</li>
+        <li>{{ 'privacy.visibility.adventures' | t }}</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.storage.title' | t }}</h2>
+      <p>{{ 'privacy.storage.body' | t }}</p>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.retention.title' | t }}</h2>
+      <ul>
+        <li>{{ 'privacy.retention.account' | t }}</li>
+        <li>{{ 'privacy.retention.backups' | t }}</li>
+        <li>{{ 'privacy.retention.logs' | t }}</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.browser.title' | t }}</h2>
+      <p>{{ 'privacy.browser.intro' | t }}</p>
+      <ul>
+        <li>{{ 'privacy.browser.token' | t }}</li>
+        <li>{{ 'privacy.browser.username' | t }}</li>
+        <li>{{ 'privacy.browser.language' | t }}</li>
+      </ul>
+      <p>{{ 'privacy.browser.noTracking' | t }}</p>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.rights.title' | t }}</h2>
+      <p>{{ 'privacy.rights.intro' | t }}</p>
+      <ul>
+        <li>{{ 'privacy.rights.access' | t }}</li>
+        <li>{{ 'privacy.rights.rectification' | t }}</li>
+        <li>{{ 'privacy.rights.erasure' | t }}</li>
+        <li>{{ 'privacy.rights.restriction' | t }}</li>
+        <li>{{ 'privacy.rights.portability' | t }}</li>
+      </ul>
+      <p>{{ 'privacy.rights.howTo' | t }}</p>
+      <p>
+        {{ 'privacy.rights.complaint' | t }}
+        <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer">www.garanteprivacy.it</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>{{ 'privacy.changes.title' | t }}</h2>
+      <p>{{ 'privacy.changes.body' | t }}</p>
+    </section>
+  </main>
+</div>

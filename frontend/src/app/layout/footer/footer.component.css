@@ -43,6 +43,24 @@
   white-space: nowrap;
 }
 
+.footer-link {
+  font-size: 0.8rem;
+  color: #9aa0ab;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover {
+  color: #efe6d2;
+}
+
+.footer-link:focus-visible {
+  outline: 2px solid #d9b26a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 .contacts {
   display: flex;
   flex-wrap: wrap;

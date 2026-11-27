@@ -48,7 +48,9 @@ export const it = {
     passwordMismatch: 'Le password non coincidono.',
     submitLogin: 'Accedi',
     submitRegister: 'Crea account',
-    registered: 'Account creato. Accedi con la tua password.'
+    registered: 'Account creato. Accedi con la tua password.',
+    privacyNotice: 'Creando un account confermi di aver letto',
+    privacyLink: "l'informativa sulla privacy"
   },
   formErrors: {
     required: 'Campo obbligatorio',
@@ -824,11 +826,98 @@ export const it = {
     logout: 'Esci'
   },
 
+  privacy: {
+    back: 'Indietro',
+    title: 'Informativa sulla privacy',
+    updated: 'Ultimo aggiornamento: 27 novembre 2026',
+    intro:
+      'Questa pagina spiega quali dati personali raccoglie JAdventureEngine, per quali scopi li usa, per quanto tempo li conserva e quali diritti hai su di essi, come previsto dal Regolamento (UE) 2016/679 (GDPR).',
+    controller: {
+      title: 'Titolare del trattamento',
+      body: 'Il titolare del trattamento è Roberto Oteri, che ha sviluppato e gestisce JAdventureEngine. Per qualsiasi domanda sui tuoi dati puoi scrivere a:'
+    },
+    data: {
+      title: 'Dati raccolti',
+      accountLabel: 'Account:',
+      account:
+        "nome, cognome, nome utente, email e password. La password viene salvata solo in forma cifrata, da cui non è possibile risalire all'originale.",
+      profileLabel: 'Profilo:',
+      profile: 'biografia e foto profilo, se decidi di inserirle.',
+      contentLabel: 'Contenuti:',
+      content: 'le avventure che crei con le relative immagini, le recensioni che scrivi e le avventure che aggiungi ai preferiti.',
+      gameLabel: 'Partite:',
+      game: 'partite in corso, salvataggi, tempo di gioco e posizioni in classifica.',
+      technicalLabel: 'Dati tecnici:',
+      technical:
+        "a ogni visita il server registra l'indirizzo IP, la data e l'ora, la pagina richiesta e il tipo di browser."
+    },
+    purposes: {
+      title: 'Perché vengono usati',
+      serviceLabel: 'Per fornire il servizio:',
+      service:
+        "gestire il tuo account, permetterti di creare, pubblicare e giocare avventure, salvare le partite e mostrare recensioni e classifiche. La base giuridica è l'esecuzione del servizio che richiedi registrandoti (art. 6, par. 1, lett. b del GDPR).",
+      securityLabel: 'Per proteggere il sito:',
+      security:
+        "i dati tecnici e i registri dell'applicazione servono a individuare errori e abusi, come i tentativi ripetuti di accesso. La base giuridica è il legittimo interesse a mantenere il servizio sicuro (art. 6, par. 1, lett. f del GDPR).",
+      noMarketing:
+        'I dati non vengono usati per pubblicità o profilazione e non vengono venduti né ceduti a terzi.'
+    },
+    visibility: {
+      title: 'Cosa vedono gli altri utenti',
+      intro: 'Alcuni dati sono visibili agli altri utenti registrati:',
+      profile:
+        'il profilo pubblico, con nome e cognome, nome utente, email, biografia, foto profilo e il numero di avventure pubblicate, completate e di recensioni scritte;',
+      reviews: 'le recensioni, con il tuo nome utente e la foto profilo;',
+      leaderboard: 'le posizioni in classifica, con il nome utente, la foto profilo, il tempo di gioco e la data di completamento;',
+      adventures: 'le avventure che pubblichi, con il tuo nome utente come autore.'
+    },
+    storage: {
+      title: 'Dove sono conservati',
+      body: "I dati sono conservati su un server di Amazon Web Services che si trova nell'Unione Europea, a Stoccolma (Svezia). Amazon Web Services fornisce soltanto l'infrastruttura su cui funziona il sito. La comunicazione tra il tuo browser e il sito è sempre cifrata (HTTPS)."
+    },
+    retention: {
+      title: 'Per quanto tempo',
+      account:
+        "I dati dell'account e del profilo, i contenuti e le partite restano finché l'account esiste. Quando l'account viene cancellato, vengono eliminati insieme a tutto ciò che hai creato.",
+      backups:
+        'Le copie di sicurezza (backup) vengono conservate per 7 giorni: un dato cancellato scompare del tutto anche dai backup entro questo periodo.',
+      logs: 'I dati tecnici registrati dal server vengono conservati per 14 giorni.'
+    },
+    browser: {
+      title: 'Dati salvati nel browser',
+      intro:
+        'JAdventureEngine non usa cookie. Nella memoria locale del browser (local storage) salva soltanto tre informazioni, necessarie al funzionamento del sito:',
+      token: "il token di accesso, che ti mantiene connesso per 24 ore;",
+      username: "il tuo nome utente, per mostrarlo nell'interfaccia;",
+      language: 'la lingua che hai scelto.',
+      noTracking:
+        "Token e nome utente vengono cancellati quando esci dall'account. Il sito non usa strumenti di analisi, pubblicità o tracciamento."
+    },
+    rights: {
+      title: 'I tuoi diritti',
+      intro: 'In qualsiasi momento puoi chiedere di:',
+      access: 'accedere ai tuoi dati e riceverne una copia;',
+      rectification: 'correggerli, cosa che puoi fare anche direttamente dalla pagina del profilo;',
+      erasure: 'cancellare il tuo account e tutti i dati collegati;',
+      restriction: 'limitarne il trattamento o opporti al trattamento basato sul legittimo interesse;',
+      portability: 'ricevere i tuoi dati in un formato strutturato, per trasferirli altrove.',
+      howTo:
+        "Per esercitare questi diritti scrivi all'indirizzo email indicato sopra. Riceverai una risposta entro un mese.",
+      complaint:
+        'Se ritieni che i tuoi dati siano trattati in violazione del GDPR, puoi presentare reclamo al Garante per la protezione dei dati personali:'
+    },
+    changes: {
+      title: 'Modifiche a questa informativa',
+      body: "Se l'informativa cambia, la nuova versione viene pubblicata su questa pagina con la data dell'ultimo aggiornamento."
+    }
+  },
+
   footer: {
     phone: 'Telefono',
     instagram: 'Instagram',
     email: 'Email',
-    rights: '© {year} Tutti i diritti riservati'
+    rights: '© {year} Tutti i diritti riservati',
+    privacy: 'Informativa sulla privacy'
   },
 
   reviews: {

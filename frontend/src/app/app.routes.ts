@@ -21,6 +21,13 @@ export const routes: Routes = [
     pathMatch: 'full'
   },
   {
+    path: 'privacy',
+    loadComponent: () =>
+      import('./features/privacy/pages/privacy-policy/privacy-policy.component').then(
+        (m) => m.PrivacyPolicyComponent
+      )
+  },
+  {
     path: '',
     redirectTo: 'login',
     pathMatch: 'full'

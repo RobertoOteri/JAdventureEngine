@@ -50,7 +50,9 @@ export const en: Translations = {
     passwordMismatch: "Passwords don't match.",
     submitLogin: 'Log in',
     submitRegister: 'Create account',
-    registered: 'Account created. Log in with your password.'
+    registered: 'Account created. Log in with your password.',
+    privacyNotice: 'By creating an account you confirm that you have read the',
+    privacyLink: 'privacy policy'
   },
   formErrors: {
     required: 'This field is required',
@@ -825,11 +827,95 @@ export const en: Translations = {
     logout: 'Log out'
   },
 
+  privacy: {
+    back: 'Back',
+    title: 'Privacy policy',
+    updated: 'Last updated: 27 November 2026',
+    intro:
+      'This page explains which personal data JAdventureEngine collects, what it is used for, how long it is kept and what rights you have over it, as required by Regulation (EU) 2016/679 (GDPR).',
+    controller: {
+      title: 'Data controller',
+      body: 'The data controller is Roberto Oteri, who developed and runs JAdventureEngine. For any question about your data you can write to:'
+    },
+    data: {
+      title: 'Data collected',
+      accountLabel: 'Account:',
+      account:
+        'first name, last name, username, email and password. The password is only stored in encrypted form, from which the original cannot be recovered.',
+      profileLabel: 'Profile:',
+      profile: 'bio and profile picture, if you choose to add them.',
+      contentLabel: 'Content:',
+      content: 'the adventures you create with their images, the reviews you write and the adventures you add to your favorites.',
+      gameLabel: 'Games:',
+      game: 'games in progress, saved games, play time and leaderboard positions.',
+      technicalLabel: 'Technical data:',
+      technical: 'on every visit the server records the IP address, the date and time, the requested page and the browser type.'
+    },
+    purposes: {
+      title: 'Why it is used',
+      serviceLabel: 'To provide the service:',
+      service:
+        'managing your account, letting you create, publish and play adventures, saving your games and showing reviews and leaderboards. The legal basis is the performance of the service you request by signing up (Art. 6(1)(b) GDPR).',
+      securityLabel: 'To protect the website:',
+      security:
+        'technical data and application logs are used to detect errors and abuse, such as repeated login attempts. The legal basis is the legitimate interest in keeping the service secure (Art. 6(1)(f) GDPR).',
+      noMarketing: 'Your data is not used for advertising or profiling, and it is never sold or passed on to third parties.'
+    },
+    visibility: {
+      title: 'What other users can see',
+      intro: 'Some data is visible to other registered users:',
+      profile:
+        'your public profile, with first and last name, username, email, bio, profile picture and the number of adventures published, adventures completed and reviews written;',
+      reviews: 'your reviews, with your username and profile picture;',
+      leaderboard: 'your leaderboard positions, with your username, profile picture, play time and completion date;',
+      adventures: 'the adventures you publish, with your username as the author.'
+    },
+    storage: {
+      title: 'Where it is stored',
+      body: 'Data is stored on an Amazon Web Services server located in the European Union, in Stockholm (Sweden). Amazon Web Services only provides the infrastructure the website runs on. Communication between your browser and the website is always encrypted (HTTPS).'
+    },
+    retention: {
+      title: 'How long it is kept',
+      account:
+        'Account and profile data, content and games are kept for as long as the account exists. When the account is deleted, they are removed together with everything you created.',
+      backups:
+        'Backups are kept for 7 days: deleted data disappears completely from the backups within this period.',
+      logs: 'Technical data recorded by the server is kept for 14 days.'
+    },
+    browser: {
+      title: 'Data stored in the browser',
+      intro:
+        "JAdventureEngine does not use cookies. It only stores three pieces of information in the browser's local storage, all needed for the website to work:",
+      token: 'the access token, which keeps you signed in for 24 hours;',
+      username: 'your username, to show it in the interface;',
+      language: 'the language you chose.',
+      noTracking:
+        'The token and username are removed when you log out. The website uses no analytics, advertising or tracking tools.'
+    },
+    rights: {
+      title: 'Your rights',
+      intro: 'At any time you can ask to:',
+      access: 'access your data and receive a copy of it;',
+      rectification: 'correct it, which you can also do directly from your profile page;',
+      erasure: 'delete your account and all related data;',
+      restriction: 'restrict its processing or object to processing based on legitimate interest;',
+      portability: 'receive your data in a structured format, to move it elsewhere.',
+      howTo: 'To exercise these rights, write to the email address above. You will receive a reply within one month.',
+      complaint:
+        'If you believe your data is being processed in breach of the GDPR, you can lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali):'
+    },
+    changes: {
+      title: 'Changes to this policy',
+      body: 'If this policy changes, the new version is published on this page with the date of the last update.'
+    }
+  },
+
   footer: {
     phone: 'Phone',
     instagram: 'Instagram',
     email: 'Email',
-    rights: '© {year} All rights reserved'
+    rights: '© {year} All rights reserved',
+    privacy: 'Privacy policy'
   },
   reviews: {
     stars: {
